@@ -2,6 +2,9 @@
 
 [Vote in the poll](https://youpaywhodecides.alperugurcan.workers.dev/)
 
-**Do you feel free using AI?** Choose YES or NO to see the updated split.
+**Do you feel free using AI?**
 
-Each click adds one vote. Repeat voting is allowed, so the percentages describe votes, not unique people. The page refreshes the totals when you open it or vote.
+Pick **YES** or **NO** and watch the chart update.
+
+Each click counts as one vote.  
+You can vote as many times as you like.
